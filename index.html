@@ -1,0 +1,1642 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Goldene Reisekunst — Luxusreisen in die Alpen</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Lato:wght@300;400;700&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --gold: #c9a96e;
+    --gold-light: #e7d3a8;
+    --gold-dark: #8c7a4f;
+    --black: #14110f;
+    --cream: #faf6ef;
+    --white: #ffffff;
+    --gray: #6b6359;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Lato', sans-serif;
+    color: var(--black);
+    background: var(--cream);
+    line-height: 1.7;
+  }
+  h1, h2, h3, h4 { font-family: 'Cormorant Garamond', serif; font-weight: 500; letter-spacing: 0.5px; }
+  a { color: var(--gold-dark); text-decoration: none; }
+  a:hover { color: var(--gold); }
+
+  /* ===== NAV ===== */
+  header.nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    background: rgba(20,17,15,0.95);
+    backdrop-filter: blur(10px);
+    padding: 18px 5%;
+    display: flex; justify-content: space-between; align-items: center;
+    border-bottom: 1px solid rgba(201,169,110,0.3);
+  }
+  .logo {
+    font-family: 'Great Vibes', cursive;
+    font-size: 32px;
+    color: var(--gold);
+    letter-spacing: 1px;
+  }
+  .logo small {
+    display: block;
+    font-family: 'Lato', sans-serif;
+    font-size: 9px;
+    letter-spacing: 6px;
+    color: var(--gold-light);
+    text-transform: uppercase;
+    margin-top: -8px;
+  }
+  nav ul { list-style: none; display: flex; gap: 35px; }
+  nav a {
+    color: var(--cream);
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    transition: color 0.3s;
+  }
+  nav a:hover { color: var(--gold); }
+
+  /* ===== HERO ===== */
+  .hero {
+    height: 100vh;
+    background:
+      linear-gradient(rgba(20,17,15,0.55), rgba(20,17,15,0.55)),
+      url('img/photo-1527668752968-14dc70a27c95.jpg') center/cover,
+      linear-gradient(135deg, #2c2418, #14110f);
+    color: var(--cream);
+    display: flex; flex-direction: column; justify-content: center; align-items: center;
+    text-align: center;
+    padding: 0 20px;
+  }
+  .hero .ornament {
+    color: var(--gold);
+    font-size: 28px;
+    letter-spacing: 12px;
+    margin-bottom: 20px;
+  }
+  .hero h1 {
+    font-size: clamp(46px, 8vw, 96px);
+    color: var(--white);
+    margin-bottom: 20px;
+    text-shadow: 0 2px 30px rgba(0,0,0,0.5);
+  }
+  .hero h1 span {
+    display: block;
+    font-family: 'Great Vibes', cursive;
+    color: var(--gold);
+    font-size: clamp(36px, 6vw, 72px);
+    margin-top: 10px;
+  }
+  .hero .tagline {
+    font-size: 18px;
+    color: var(--gold-light);
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin: 25px 0 40px;
+  }
+  .hero .subtitle {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    font-style: italic;
+    max-width: 700px;
+    color: var(--cream);
+    margin-bottom: 50px;
+  }
+  .btn-gold {
+    display: inline-block;
+    padding: 16px 50px;
+    background: transparent;
+    color: var(--gold);
+    border: 1px solid var(--gold);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: 700;
+    transition: all 0.4s;
+    cursor: pointer;
+  }
+  .btn-gold:hover {
+    background: var(--gold);
+    color: var(--black);
+  }
+
+  /* ===== SECTIONS ===== */
+  section { padding: 100px 8%; }
+  .section-title {
+    text-align: center;
+    margin-bottom: 60px;
+  }
+  .section-title .ornament {
+    color: var(--gold);
+    letter-spacing: 8px;
+    font-size: 14px;
+    margin-bottom: 15px;
+  }
+  .section-title h2 {
+    font-size: clamp(36px, 5vw, 60px);
+    color: var(--black);
+    margin-bottom: 15px;
+  }
+  .section-title h2 span {
+    color: var(--gold);
+    font-family: 'Great Vibes', cursive;
+    font-weight: 400;
+  }
+  .section-title p {
+    color: var(--gray);
+    max-width: 700px;
+    margin: 0 auto;
+    font-size: 16px;
+  }
+
+  /* ===== ÜBER UNS ===== */
+  .uber {
+    background: var(--white);
+    text-align: center;
+  }
+  .uber .lead {
+    max-width: 850px;
+    margin: 0 auto 50px;
+    font-size: 19px;
+    line-height: 1.9;
+    color: var(--gray);
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+  }
+  .uber-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 40px;
+    max-width: 1100px;
+    margin: 60px auto 0;
+  }
+  .uber-item {
+    padding: 30px 20px;
+    border-top: 1px solid var(--gold);
+  }
+  .uber-item .num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 48px;
+    color: var(--gold);
+    margin-bottom: 10px;
+  }
+  .uber-item h4 {
+    font-size: 22px;
+    margin-bottom: 12px;
+    color: var(--black);
+  }
+  .uber-item p { color: var(--gray); font-size: 15px; }
+
+  /* ===== TRIPS OVERVIEW ===== */
+  .trips-overview { background: var(--cream); }
+  .trips-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 40px;
+    margin-top: 30px;
+  }
+  .trip-card {
+    background: var(--white);
+    overflow: hidden;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.06);
+    transition: transform 0.4s, box-shadow 0.4s;
+  }
+  .trip-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 60px rgba(0,0,0,0.12);
+  }
+  .trip-card .img {
+    height: 280px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+  }
+  .trip-card .img::after {
+    content: '';
+    position: absolute; inset: 0;
+    background: linear-gradient(to bottom, transparent 50%, rgba(0,0,0,0.4));
+  }
+  .trip-card .flag {
+    position: absolute; top: 20px; left: 20px;
+    background: rgba(20,17,15,0.85);
+    color: var(--gold);
+    padding: 8px 16px;
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    z-index: 2;
+  }
+  .trip-card .body { padding: 35px; }
+  .trip-card h3 {
+    font-size: 32px;
+    margin-bottom: 8px;
+  }
+  .trip-card .target {
+    color: var(--gold);
+    font-size: 12px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+  .trip-card p { color: var(--gray); margin-bottom: 25px; font-size: 15px; }
+  .trip-card .price-from {
+    border-top: 1px solid #eee;
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .trip-card .price-from small { color: var(--gray); font-size: 12px; text-transform: uppercase; letter-spacing: 2px; }
+  .trip-card .price-from .price {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 28px;
+    color: var(--gold-dark);
+  }
+
+  /* ===== TRIP DETAIL ===== */
+  .trip-section {
+    background: var(--white);
+    border-top: 1px solid #eee;
+  }
+  .trip-section.alt { background: var(--cream); }
+
+  .trip-hero {
+    height: 60vh;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: flex-end;
+    padding: 60px 8% 50px;
+    position: relative;
+    color: var(--white);
+    margin: -100px -8% 60px;
+  }
+  .trip-hero::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: linear-gradient(to bottom, rgba(20,17,15,0.3), rgba(20,17,15,0.85));
+  }
+  .trip-hero-content { position: relative; z-index: 2; max-width: 800px; }
+  .trip-hero .country {
+    color: var(--gold);
+    font-size: 14px;
+    letter-spacing: 6px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+  .trip-hero h2 {
+    font-size: clamp(40px, 6vw, 72px);
+    color: var(--white);
+    margin-bottom: 15px;
+  }
+  .trip-hero h2 span {
+    display: block;
+    font-family: 'Great Vibes', cursive;
+    color: var(--gold);
+    font-size: 0.6em;
+  }
+  .trip-hero .info-row {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+    font-size: 14px;
+    letter-spacing: 1px;
+  }
+  .trip-hero .info-row span { display: flex; align-items: center; gap: 8px; }
+  .trip-hero .info-row strong { color: var(--gold); }
+
+  .trip-intro {
+    max-width: 850px;
+    margin: 0 auto 80px;
+    text-align: center;
+    font-size: 18px;
+    color: var(--gray);
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    line-height: 1.9;
+  }
+
+  /* ===== ITINERARY ===== */
+  .itinerary {
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+  .day {
+    display: grid;
+    grid-template-columns: 120px 1fr;
+    gap: 40px;
+    padding: 40px 0;
+    border-bottom: 1px solid #ece5d8;
+  }
+  .day:last-child { border-bottom: none; }
+  .day-num {
+    text-align: right;
+    border-right: 2px solid var(--gold);
+    padding-right: 30px;
+  }
+  .day-num small {
+    display: block;
+    color: var(--gold);
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+  }
+  .day-num strong {
+    display: block;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 56px;
+    line-height: 1;
+    color: var(--black);
+  }
+  .day-content h4 {
+    font-size: 28px;
+    margin-bottom: 8px;
+    color: var(--black);
+  }
+  .day-content .city {
+    color: var(--gold-dark);
+    font-size: 13px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+  }
+  .day-content ul {
+    list-style: none;
+  }
+  .day-content ul li {
+    padding-left: 22px;
+    position: relative;
+    margin-bottom: 8px;
+    color: var(--gray);
+  }
+  .day-content ul li::before {
+    content: '✦';
+    position: absolute;
+    left: 0;
+    color: var(--gold);
+    font-size: 11px;
+    top: 5px;
+  }
+
+  /* ===== HOTELS / RESTAURANTS GALLERY ===== */
+  .gallery-title {
+    text-align: center;
+    margin: 80px 0 40px;
+  }
+  .gallery-title h3 {
+    font-size: 42px;
+    color: var(--black);
+  }
+  .gallery-title h3 span {
+    font-family: 'Great Vibes', cursive;
+    color: var(--gold);
+  }
+  .gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  .gallery-item {
+    background: var(--white);
+    overflow: hidden;
+    box-shadow: 0 6px 25px rgba(0,0,0,0.08);
+  }
+  .gallery-item .img {
+    height: 220px;
+    background-size: cover;
+    background-position: center;
+  }
+  .gallery-item .text { padding: 22px; }
+  .gallery-item h5 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    color: var(--black);
+    margin-bottom: 6px;
+  }
+  .gallery-item .meta {
+    color: var(--gold);
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+  }
+  .gallery-item p {
+    color: var(--gray);
+    font-size: 14px;
+  }
+  .gallery-item .stars { color: var(--gold); margin-bottom: 6px; font-size: 14px; }
+
+  /* ===== PRICE CARD ===== */
+  .price-card {
+    max-width: 900px;
+    margin: 80px auto 0;
+    background: linear-gradient(135deg, #1a1612, #2a2218);
+    color: var(--cream);
+    padding: 50px;
+    border: 1px solid var(--gold-dark);
+    position: relative;
+  }
+  .price-card::before {
+    content: '';
+    position: absolute;
+    inset: 8px;
+    border: 1px solid rgba(201,169,110,0.3);
+    pointer-events: none;
+  }
+  .price-card h3 {
+    text-align: center;
+    color: var(--gold);
+    font-size: 36px;
+    margin-bottom: 30px;
+  }
+  .price-card .breakdown {
+    margin: 30px 0;
+  }
+  .price-card .row {
+    display: flex;
+    justify-content: space-between;
+    padding: 14px 0;
+    border-bottom: 1px solid rgba(201,169,110,0.15);
+    font-size: 15px;
+  }
+  .price-card .row:last-child { border-bottom: none; }
+  .price-card .row span:last-child {
+    color: var(--gold-light);
+    font-weight: 700;
+  }
+  .price-card .total {
+    margin-top: 30px;
+    padding-top: 25px;
+    border-top: 2px solid var(--gold);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .price-card .total .label {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 24px;
+    color: var(--gold);
+  }
+  .price-card .total .amount {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 48px;
+    color: var(--gold-light);
+    font-weight: 600;
+  }
+  .price-card .total .amount small {
+    display: block;
+    font-size: 12px;
+    text-align: right;
+    color: var(--gray);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+
+  /* ===== FLIGHT BOX ===== */
+  .flight-box {
+    background: rgba(201,169,110,0.08);
+    border: 1px dashed var(--gold-dark);
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 0;
+  }
+  .flight-box h4 {
+    color: var(--gold);
+    font-size: 22px;
+    margin-bottom: 15px;
+  }
+  .flight-box .flight-row {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr auto;
+    gap: 15px;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(201,169,110,0.1);
+  }
+  .flight-box .flight-row:last-child { border-bottom: none; }
+  .flight-box .flight-row .city { font-size: 16px; color: var(--cream); }
+  .flight-box .flight-row .city small { display: block; color: var(--gray); font-size: 11px; letter-spacing: 2px; }
+  .flight-box .flight-row .arrow { color: var(--gold); font-size: 20px; }
+  .flight-box .flight-row .price { color: var(--gold-light); font-weight: 700; font-size: 16px; }
+  .flight-box .class-tag {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--black);
+    padding: 4px 12px;
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+  }
+
+  /* ===== AGENTS ===== */
+  .agents {
+    background: linear-gradient(180deg, var(--cream), var(--white));
+  }
+  .agents-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 50px;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+  .agent {
+    text-align: center;
+    background: var(--white);
+    padding: 50px 30px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.06);
+    transition: transform 0.4s;
+  }
+  .agent:hover { transform: translateY(-5px); }
+  .agent .photo {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    margin: 0 auto 25px;
+    background-size: cover;
+    background-position: center;
+    border: 4px solid var(--gold);
+    padding: 4px;
+    background-clip: content-box;
+  }
+  .agent h4 {
+    font-size: 28px;
+    color: var(--black);
+    margin-bottom: 5px;
+  }
+  .agent .role {
+    color: var(--gold);
+    font-size: 11px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+  .agent p { color: var(--gray); font-size: 14px; margin-bottom: 20px; }
+  .agent .email {
+    display: inline-block;
+    color: var(--gold-dark);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px;
+    border-top: 1px solid var(--gold);
+    padding-top: 15px;
+    font-style: italic;
+  }
+  .agent .lang {
+    margin-top: 15px;
+    font-size: 11px;
+    color: var(--gray);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+
+  /* ===== CONTACT ===== */
+  .contact {
+    background: linear-gradient(135deg, #14110f, #2a2218);
+    color: var(--cream);
+    text-align: center;
+  }
+  .contact .section-title h2 { color: var(--white); }
+  .contact .section-title h2 span { color: var(--gold); }
+  .contact p { color: var(--gold-light); }
+  .contact-info {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 40px;
+    max-width: 900px;
+    margin: 50px auto 0;
+  }
+  .contact-info .item h4 {
+    color: var(--gold);
+    font-size: 14px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+  }
+  .contact-info .item p {
+    color: var(--cream);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    font-style: italic;
+  }
+
+  /* ===== FOOTER ===== */
+  footer {
+    background: #0c0a08;
+    color: var(--gray);
+    padding: 50px 8% 30px;
+    text-align: center;
+  }
+  footer .logo { color: var(--gold); margin-bottom: 15px; }
+  footer p { font-size: 13px; margin-bottom: 8px; }
+  footer .socials { margin: 20px 0; }
+  footer .socials a {
+    display: inline-block;
+    width: 40px; height: 40px;
+    border: 1px solid var(--gold-dark);
+    border-radius: 50%;
+    margin: 0 6px;
+    line-height: 38px;
+    color: var(--gold);
+    font-size: 16px;
+    transition: all 0.3s;
+  }
+  footer .socials a:hover { background: var(--gold); color: var(--black); }
+  footer .copy {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(201,169,110,0.15);
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+
+  /* ===== RESPONSIVE ===== */
+  @media (max-width: 768px) {
+    nav ul { display: none; }
+    section { padding: 70px 6%; }
+    .day { grid-template-columns: 1fr; gap: 15px; }
+    .day-num { text-align: left; border-right: none; border-left: 2px solid var(--gold); padding-left: 20px; padding-right: 0; }
+    .day-num strong { font-size: 36px; }
+    .price-card { padding: 30px 20px; }
+    .flight-box .flight-row { grid-template-columns: 1fr; text-align: center; }
+    .trip-hero { height: 50vh; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ============== NAVIGATION ============== -->
+<header class="nav">
+  <div class="logo">Goldene Reisekunst<small>Luxusreisen seit 2026</small></div>
+  <nav>
+    <ul>
+      <li><a href="#uber">Über uns</a></li>
+      <li><a href="#schweiz">Schweiz</a></li>
+      <li><a href="#oesterreich">Österreich</a></li>
+      <li><a href="#deutschland">Deutschland</a></li>
+      <li><a href="#agenten">Agenten</a></li>
+      <li><a href="#kontakt">Kontakt</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- ============== HERO ============== -->
+<section class="hero">
+  <div class="ornament">✦ ✦ ✦</div>
+  <h1>Goldene Reisekunst<span>Luxus in den Alpen</span></h1>
+  <div class="tagline">Schweiz · Österreich · Deutschland</div>
+  <p class="subtitle">"Reisen Sie mit Stil. Wir machen aus Ihrer Reise einen unvergesslichen Moment."</p>
+  <a href="#trips" class="btn-gold">Unsere Reisen entdecken</a>
+</section>
+
+<!-- ============== ÜBER UNS ============== -->
+<section class="uber" id="uber">
+  <div class="section-title">
+    <div class="ornament">✦ ÜBER UNS ✦</div>
+    <h2>Wer <span>wir sind</span></h2>
+    <p>Wir sind eine kleine Agentur für Luxusreisen. Wir lieben die Berge und die Tradition.</p>
+  </div>
+  <p class="lead">
+    "Goldene Reisekunst" bedeutet "Goldene Reise-Kunst". Wir planen Reisen für Paare, Freunde und Familien.
+    Bei uns finden Sie nur die besten Hotels und Restaurants. Sie reisen in der ersten Klasse.
+    Sie schlafen in Luxus-Hotels. Sie essen in Sterne-Restaurants. Wir machen alles für Sie.
+  </p>
+  <div class="uber-grid">
+    <div class="uber-item">
+      <div class="num">10</div>
+      <h4>Tage Reise</h4>
+      <p>Jede Reise dauert zehn Tage. Vom 11. bis 21. Dezember 2026.</p>
+    </div>
+    <div class="uber-item">
+      <div class="num">3</div>
+      <h4>Länder</h4>
+      <p>Schweiz, Österreich und Deutschland. Drei wunderschöne Länder mit Bergen und Schnee.</p>
+    </div>
+    <div class="uber-item">
+      <div class="num">★★</div>
+      <h4>Michelin-Sterne</h4>
+      <p>Sie essen in den besten Restaurants. Viele Restaurants haben zwei Michelin-Sterne.</p>
+    </div>
+    <div class="uber-item">
+      <div class="num">1.</div>
+      <h4>Klasse</h4>
+      <p>Sie fliegen immer in der ersten Klasse. Sie haben den besten Komfort.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============== TRIPS OVERVIEW ============== -->
+<section class="trips-overview" id="trips">
+  <div class="section-title">
+    <div class="ornament">✦ UNSERE REISEN ✦</div>
+    <h2>Drei <span>Träume</span> in den Alpen</h2>
+    <p>Wählen Sie Ihre Lieblingsreise. Für Paare, für Freunde oder für die Familie.</p>
+  </div>
+  <div class="trips-grid">
+    <a href="#schweiz" class="trip-card">
+      <div class="img" style="background-image:url('img/photo-1527668752968-14dc70a27c95.jpg'), linear-gradient(135deg,#3a4d5c,#1a2b3c);">
+        <span class="flag">🇨🇭 Schweiz</span>
+      </div>
+      <div class="body">
+        <h3>Romantik in der Schweiz</h3>
+        <div class="target">Für Paare · 10 Tage</div>
+        <p>Eine romantische Reise in die schönsten Berge. Zürich, Luzern, Interlaken und Zermatt. Mit dem Glacier Express und Helikopter über die Alpen.</p>
+        <div class="price-from">
+          <small>Ab Preis pro Paar</small>
+          <span class="price">38.500 €</span>
+        </div>
+      </div>
+    </a>
+
+    <a href="#oesterreich" class="trip-card">
+      <div class="img" style="background-image:url('img/photo-1516550893923-42d28e5677af.jpg'), linear-gradient(135deg,#5c4d3a,#2c1f15);">
+        <span class="flag">🇦🇹 Österreich</span>
+      </div>
+      <div class="body">
+        <h3>Abenteuer in Österreich</h3>
+        <div class="target">Für Freunde · 10 Tage</div>
+        <p>Eine elegante Reise mit Freunden. Wien, Salzburg und Innsbruck. Sterne-Restaurants, exklusive Clubs und VIP-Skifahren in den Alpen.</p>
+        <div class="price-from">
+          <small>Ab Preis pro Person</small>
+          <span class="price">31.500 €</span>
+        </div>
+      </div>
+    </a>
+
+    <a href="#deutschland" class="trip-card">
+      <div class="img" style="background-image:url('img/photo-1583407723467-9b2d22504831.jpg'), linear-gradient(135deg,#4d5c3a,#1f2c15);">
+        <span class="flag">🇩🇪 Deutschland</span>
+      </div>
+      <div class="body">
+        <h3>Familie in Deutschland</h3>
+        <div class="target">Für Familien · 10 Tage</div>
+        <p>Eine magische Reise für die ganze Familie. München, Nürnberg und Berlin. Schloss Neuschwanstein, Weihnachtsmärkte und Aktivitäten für Kinder.</p>
+        <div class="price-from">
+          <small>Ab Preis pro Familie (4)</small>
+          <span class="price">45.000 €</span>
+        </div>
+      </div>
+    </a>
+  </div>
+</section>
+
+<!-- ============== SCHWEIZ ============== -->
+<section class="trip-section" id="schweiz">
+  <div class="trip-hero" style="background-image:url('img/photo-1527668752968-14dc70a27c95.jpg'), linear-gradient(135deg,#3a4d5c,#1a2b3c);">
+    <div class="trip-hero-content">
+      <div class="country">🇨🇭 SCHWEIZ · ROMANTIK</div>
+      <h2>Schweizer Alpen<span>Eine Reise für Verliebte</span></h2>
+      <div class="info-row">
+        <span>📅 <strong>11. – 21. Dezember 2026</strong></span>
+        <span>👥 <strong>Für Paare</strong></span>
+        <span>✈️ <strong>Erste Klasse</strong></span>
+        <span>🏔️ <strong>Zürich → Zermatt</strong></span>
+      </div>
+    </div>
+  </div>
+
+  <p class="trip-intro">
+    Diese Reise ist perfekt für Paare. Sie fahren von Zürich nach Zermatt.
+    Sie schlafen in den schönsten Hotels der Schweiz. Sie essen romantisch.
+    Sie sehen das Matterhorn und fliegen mit dem Helikopter über die Alpen.
+  </p>
+
+  <div class="itinerary">
+
+    <div class="day">
+      <div class="day-num"><small>Tag</small><strong>1</strong></div>
+      <div class="day-content">
+        <h4>Ankunft in Zürich</h4>
+        <div class="city">Zürich</div>
+        <ul>
+          <li>Privater Transfer mit Luxus-Auto vom Flughafen.</li>
+          <li>Check-in im "The Dolder Grand". Ein wunderschönes Hotel auf einem Hügel.</li>
+          <li>Nachmittag frei im Hotel-Spa. Sie können entspannen.</li>
+          <li>Abendessen im Restaurant des Hotels (2★ Michelin).</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="day">
+      <div class="day-num"><small>Tag</small><strong>2</strong></div>
+      <div class="day-content">
+        <h4>Ein Tag in Zürich</h4>
+        <div class="city">Zürich</div>
+        <ul>
+          <li>Gourmet-Frühstück im Hotel.</li>
+          <li>Privater Tour durch die Stadt mit einem Guide.</li>
+          <li>Shopping in der berühmten Bahnhofstrasse.</li>
+          <li>Abendessen im "Pavillon Zurich" (gehobene Küche).</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="day">
+      <div class="day-num"><small>Tag</small><strong>3</strong></div>
+      <div class="day-content">
+        <h4>Mit dem Zug nach Luzern</h4>
+        <div class="city">Zürich → Luzern</div>
+        <ul>
+          <li>Transfer mit dem Panorama-Zug, erste Klasse.</li>
+          <li>Check-in im "Mandarin Oriental Palace Lucerne".</li>
+          <li>Spaziergang am wunderschönen See.</li>
+          <li>Abendessen im Restaurant des Hotels.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="day">
+      <div class="day-num"><small>Tag</small><strong>4</strong></div>
+      <div class="day-content">
+        <h4>Der See und die Berge</h4>
+        <div class="city">Luzern</div>
+        <ul>
+          <li>Privater Bootsausflug auf dem See.</li>
+          <li>Optional: Ausflug zum Berg Pilatus mit der Bahn.</li>
+          <li>Abendessen im "Restaurant Balances".</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="day">
+      <div class="day-num"><small>Tag</small><strong>5</strong></div>
+      <div class="day-content">
+        <h4>Weiter nach Interlaken</h4>
+        <div class="city">Luzern → Interlaken</div>
+        <ul>
+          <li>Transfer mit dem Panorama-Zug.</li>
+          <li>Check-in im "Victoria Jungfrau Grand Hotel & Spa".</li>
+          <li>Spa und Paar-Massage. Pure Romantik.</li>
+          <li>Abendessen im Hotel.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="day">
+      <div class="day-num"><small>Tag</small><strong>6</strong></div>
+      <div class="day-content">
+        <h4>Helikopter über die Alpen</h4>
+        <div class="city">Interlaken</div>
+        <ul>
+          <li>Morgen frei zum Entspannen.</li>
+          <li>Privater Flug mit dem Helikopter über die Alpen.</li>
+          <li>Privates Gourmet-Abendessen für zwei.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="day">
+      <div class="day-num"><small>Tag</small><strong>7</strong></div>
+      <div class="day-content">
+        <h4>Glacier Express nach Zermatt</h4>
+        <div class="city">Interlaken → Zermatt</div>
+        <ul>
+          <li>Transfer mit dem berühmten Glacier Express, erste Klasse.</li>
+          <li>Check-in im "The Omnia". Ein modernes Berg-Hotel.</li>
+          <li>Abendessen mit Blick auf das Matterhorn.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="day">
+      <div class="day-num"><small>Tag</small><strong>8</strong></div>
+      <div class="day-content">
+        <h4>Ski-Tag mit Privat-Lehrer</h4>
+        <div class="city">Zermatt</div>
+        <ul>
+          <li>Skifahren mit einem privaten Ski-Lehrer.</li>
+          <li>Spa am Nachmittag.</li>
+          <li>Abendessen im "After Seven" (Michelin).</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="day">
+      <div class="day-num"><small>Tag</small><strong>9</strong></div>
+      <div class="day-content">
+        <h4>Schnee und Romantik</h4>
+        <div class="city">Zermatt</div>
+        <ul>
+          <li>Schlittenfahrt oder Wanderung im Schnee.</li>
+          <li>Romantisches privates Abendessen.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="day">
+      <div class="day-num"><small>Tag</small><strong>10</strong></div>
+      <div class="day-content">
+        <h4>Rückreise</h4>
+        <div class="city">Zermatt → Madrid</div>
+        <ul>
+          <li>Transfer mit dem Helikopter zum Flughafen.</li>
+          <li>Erste Klasse Flug nach Hause. Mit goldenen Erinnerungen.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- HOTELS SCHWEIZ -->
+  <div class="gallery-title">
+    <h3>Unsere <span>Hotels</span> in der Schweiz</h3>
+  </div>
+  <div class="gallery">
+    <div class="gallery-item">
+      <div class="img" style="background-image:url('img/photo-1564501049412-61c2a3083791.jpg'), linear-gradient(135deg,#8c7a4f,#3a2f1f);"></div>
+      <div class="text">
+        <div class="stars">★★★★★</div>
+        <h5>The Dolder Grand</h5>
+        <div class="meta">Zürich · 2 Nächte</div>
+        <p>Ein berühmtes 5-Sterne Hotel auf einem Hügel. Mit Spa, Golf und einem Michelin-Restaurant.</p>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <div class="img" style="background-image:url('img/photo-1566073771259-6a8506099945.jpg'), linear-gradient(135deg,#4f6c8c,#1f3a5a);"></div>
+      <div class="text">
+        <div class="stars">★★★★★</div>
+        <h5>Mandarin Oriental Palace</h5>
+        <div class="meta">Luzern · 2 Nächte</div>
+        <p>Ein Palast direkt am See. Mit großem Spa und Blick auf die Berge.</p>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <div class="img" style="background-image:url('img/photo-1551882547-ff40c63fe5fa.jpg'), linear-gradient(135deg,#6b5e3a,#2c2415);"></div>
+      <div class="text">
+        <div class="stars">★★★★★</div>
+        <h5>Victoria Jungfrau Grand Hotel</h5>
+        <div class="meta">Interlaken · 2 Nächte</div>
+        <p>Ein klassisches Grand-Hotel mit langer Tradition. Mit Paar-Spa und Blick auf die Jungfrau.</p>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <div class="img" style="background-image:url('img/photo-1542314831-068cd1dbfeeb.jpg'), linear-gradient(135deg,#3a4f6c,#15243a);"></div>
+      <div class="text">
+        <div class="stars">★★★★★</div>
+        <h5>The Omnia</h5>
+        <div class="meta">Zermatt · 3 Nächte</div>
+        <p>Ein modernes Design-Hotel im Berg. Mit perfektem Blick auf das Matterhorn.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- RESTAURANTS SCHWEIZ -->
+  <div class="gallery-title">
+    <h3>Unsere <span>Restaurants</span></h3>
+  </div>
+  <div class="gallery">
+    <div class="gallery-item">
+      <div class="img" style="background-image:url('img/photo-1414235077428-338989a2e8c0.jpg'), linear-gradient(135deg,#4f3a2c,#1f1510);"></div>
+      <div class="text">
+        <div class="stars">★★ Michelin</div>
+        <h5>The Restaurant</h5>
+        <div class="meta">Zürich · The Dolder Grand</div>
+        <p>Hohe Küche mit zwei Michelin-Sternen. Eine kulinarische Reise.</p>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <div class="img" style="background-image:url('img/photo-1517248135467-4c7edcad34c4.jpg'), linear-gradient(135deg,#3a4f4f,#152c2c);"></div>
+      <div class="text">
+        <div class="stars">★ Michelin</div>
+        <h5>Pavillon Zurich</h5>
+        <div class="meta">Zürich · Hotel Baur au Lac</div>
+        <p>Romantisches Restaurant mit moderner Küche. Perfekt für ein Date.</p>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <div class="img" style="background-image:url('img/photo-1559339352-11d035aa65de.jpg'), linear-gradient(135deg,#5c4d3a,#2c1f15);"></div>
+      <div class="text">
+        <div class="stars">★ Michelin</div>
+        <h5>Restaurant Balances</h5>
+        <div class="meta">Luzern</div>
+        <p>Klassisches Restaurant am Wasser. Mit traditionellen Schweizer Spezialitäten.</p>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <div class="img" style="background-image:url('img/photo-1546833999-b9f581a1996d.jpg'), linear-gradient(135deg,#3a3a4f,#15152c);"></div>
+      <div class="text">
+        <div class="stars">★ Michelin</div>
+        <h5>After Seven</h5>
+        <div class="meta">Zermatt · Backstage Hotel</div>
+        <p>Modernes Restaurant in Zermatt. Mit Blick auf die Berge und die Sterne.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- PRICE SCHWEIZ -->
+  <div class="price-card">
+    <h3>Preis & Details</h3>
+    <div class="flight-box">
+      <span class="class-tag">✈ Erste Klasse · First Class</span>
+      <h4>Ihre Flüge</h4>
+      <div class="flight-row">
+        <div class="city">Madrid <small>MAD</small></div>
+        <div class="arrow">→</div>
+        <div class="city">Zürich <small>ZRH</small></div>
+        <div class="price">3.800 €</div>
+      </div>
+      <div class="flight-row">
+        <div class="city">Genf <small>GVA</small></div>
+        <div class="arrow">→</div>
+        <div class="city">Madrid <small>MAD</small></div>
+        <div class="price">3.700 €</div>
+      </div>
+    </div>
+    <div class="breakdown">
+      <div class="row"><span>Hotel "The Dolder Grand" — 2 Nächte</span><span>3.200 €</span></div>
+      <div class="row"><span>Hotel "Mandarin Oriental Lucerne" — 2 Nächte</span><span>3.000 €</span></div>
+      <div class="row"><span>Hotel "Victoria Jungfrau" — 2 Nächte</span><span>2.800 €</span></div>
+      <div class="row"><span>Hotel "The Omnia" Zermatt — 3 Nächte</span><span>4.500 €</span></div>
+      <div class="row"><span>Glacier Express — Erste Klasse</span><span>800 €</span></div>
+      <div class="row"><span>Helikopter-Flug über die Alpen</span><span>3.500 €</span></div>
+      <div class="row"><span>Helikopter-Transfer zum Flughafen</span><span>4.000 €</span></div>
+      <div class="row"><span>Privater Transfer + Luxus-Auto</span><span>1.200 €</span></div>
+      <div class="row"><span>Privatführungen + Sterne-Restaurants</span><span>5.500 €</span></div>
+      <div class="row"><span>Spa, Skifahren mit Lehrer + Aktivitäten</span><span>2.500 €</span></div>
+      <div class="row"><span>Flüge Erste Klasse (zwei Personen)</span><span>7.500 €</span></div>
+    </div>
+    <div class="total">
+      <span class="label">Gesamtpreis</span>
+      <span class="amount">38.500 €<small>pro Paar · alles inklusive</small></span>
+    </div>
+  </div>
+</section>
+
+<!-- ============== ÖSTERREICH ============== -->
+<section class="trip-section alt" id="oesterreich">
+  <div class="trip-hero" style="background-image:url('img/photo-1516550893923-42d28e5677af.jpg'), linear-gradient(135deg,#5c4d3a,#2c1f15);">
+    <div class="trip-hero-content">
+      <div class="country">🇦🇹 ÖSTERREICH · FREUNDE</div>
+      <h2>Wien & die Alpen<span>Eine Reise mit Freunden</span></h2>
+      <div class="info-row">
+        <span>📅 <strong>11. – 21. Dezember 2026</strong></span>
+        <span>👥 <strong>Für Freunde</strong></span>
+        <span>✈️ <strong>Erste Klasse</strong></span>
+        <span>🏔️ <strong>Wien → Innsbruck</strong></span>
+      </div>
+    </div>
+  </div>
+
+  <p class="trip-intro">
+    Diese Reise ist perfekt für Freunde. Sie besuchen Wien, Salzburg und Innsbruck.
+    Sie schlafen in eleganten Hotels. Sie tanzen in exklusiven Clubs.
+    Sie essen in Sterne-Restaurants. Sie fahren Ski wie ein VIP.
+  </p>
+
+  <div class="itinerary">
+    <div class="day">
+      <div class="day-num"><small>Tag</small><strong>1</strong></div>
+      <div class="day-content">
+        <h4>Ankunft in Wien</h4>
+        <div class="city">Wien</div>
+        <ul>
+          <li>Privater Transfer vom Flughafen.</li>
+          <li>Check-in im legendären "Hotel Sacher Wien".</li>
+          <li>Abendessen im "Steirereck" (2★ Michelin).</li>
+        </ul>
+      </div>
+    </div>
+    <div class="day">
+      <div class="day-num"><small>Tag</small><strong>2</strong></div>
+      <div class="day-content">
+        <h4>Wien klassisch</h4>
+        <div class="city">Wien</div>
+        <ul>
+          <li>Privater Tour durch die Altstadt.</li>
+          <li>Besuch im Schloss Schönbrunn.</li>
+          <li>Nacht in einem exklusiven Club.</li>
+          <li>Abendessen im "Mraz & Sohn" (Michelin).</li>
+        </ul>
+      </div>
+    </div>
+    <div class="day">
+      <div class="day-num"><small>Tag</small><strong>3</strong></div>
+      <div class="day-content">
+        <h4>Freier Tag in Wien</h4>
+        <div class="city">Wien</div>
+        <ul>
+          <li>Tag frei für Shopping in der Stadt.</li>
+          <li>Besuch in den historischen Wiener Cafés.</li>
+          <li>Abendessen in einem Gourmet-Restaurant.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="day">
+      <div class="day-num"><small>Tag</small><strong>4</strong></div>
+      <div class="day-content">
+        <h4>Mit dem Privatjet nach Salzburg</h4>
+        <div class="city">Wien → Salzburg</div>
+        <ul>
+          <li>Transfer mit dem Privatjet (oder Business-Zug).</li>
+          <li>Check-in im "Hotel Goldener Hirsch".</li>
+          <li>Traditionelles Luxus-Abendessen.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="day">
+      <div class="day-num"><small>Tag</small><strong>5</strong></div>
+      <div class="day-content">
+        <h4>Salzburg und die Alpen</h4>
+        <div class="city">Salzburg</div>
+        <ul>
+          <li>Privater Tour durch Salzburg, die Stadt von Mozart.</li>
+          <li>Ausflug in die Alpen.</li>
+          <li>Abendessen im "Ikarus" (Michelin-Erfahrung).</li>
+        </ul>
+      </div>
+    </div>
+    <div class="day">
+      <div class="day-num"><small>Tag</small><strong>6</strong></div>
+      <div class="day-content">
+        <h4>Aktiv im Schnee</h4>
+        <div class="city">Salzburg</div>
+        <ul>
+          <li>Outdoor-Aktivitäten im Schnee.</li>
+          <li>Spa am Nachmittag zum Entspannen.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="day">
+      <div class="day-num"><small>Tag</small><strong>7</strong></div>
+      <div class="day-content">
+        <h4>Auf nach Innsbruck</h4>
+        <div class="city">Salzburg → Innsbruck</div>
+        <ul>
+          <li>Privater Transfer in die Berge.</li>
+          <li>Check-in im "Aqua Dome Hotel".</li>
+          <li>Therme und Spa-Tag.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="day">
+      <div class="day-num"><small>Tag</small><strong>8</strong></div>
+      <div class="day-content">
+        <h4>Ski-Tag VIP</h4>
+        <div class="city">Innsbruck</div>
+        <ul>
+          <li>Skifahren in den besten Pisten.</li>
+          <li>Premium Après-Ski mit Champagner.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="day">
+      <div class="day-num"><small>Tag</small><strong>9</strong></div>
+      <div class="day-content">
+        <h4>Tag der Entspannung</h4>
+        <div class="city">Innsbruck</div>
+        <ul>
+          <li>Tag im Spa zum Entspannen.</li>
+          <li>Privates Gourmet-Abendessen mit Freunden.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="day">
+      <div class="day-num"><small>Tag</small><strong>10</strong></div>
+      <div class="day-content">
+        <h4>Rückreise</h4>
+        <div class="city">Innsbruck → Madrid</div>
+        <ul>
+          <li>VIP-Transfer zum Flughafen.</li>
+          <li>Erste Klasse Flug nach Hause.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="gallery-title">
+    <h3>Unsere <span>Hotels</span> in Österreich</h3>
+  </div>
+  <div class="gallery">
+    <div class="gallery-item">
+      <div class="img" style="background-image:url('img/photo-1455587734955-081b22074882.jpg'), linear-gradient(135deg,#6c4f3a,#2c1f15);"></div>
+      <div class="text">
+        <div class="stars">★★★★★</div>
+        <h5>Hotel Sacher Wien</h5>
+        <div class="meta">Wien · 3 Nächte</div>
+        <p>Das berühmte Wiener Hotel mit der originalen Sachertorte. Tradition seit 1876.</p>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <div class="img" style="background-image:url('img/photo-1444201983204-c43cbd584d93.jpg'), linear-gradient(135deg,#5c3a4f,#2c151f);"></div>
+      <div class="text">
+        <div class="stars">★★★★★</div>
+        <h5>Hotel Goldener Hirsch</h5>
+        <div class="meta">Salzburg · 3 Nächte</div>
+        <p>Ein Boutique-Hotel mit Geschichte, im Herzen der Altstadt.</p>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <div class="img" style="background-image:url('img/photo-1540541338287-41700207dee6.jpg'), linear-gradient(135deg,#3a5c4f,#15402c);"></div>
+      <div class="text">
+        <div class="stars">★★★★★</div>
+        <h5>Aqua Dome Hotel</h5>
+        <div class="meta">Innsbruck · 3 Nächte</div>
+        <p>Ein modernes Resort mit Therme, Spa und Pools mit heißem Wasser. Inmitten der Tiroler Berge.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="gallery-title">
+    <h3>Unsere <span>Restaurants</span></h3>
+  </div>
+  <div class="gallery">
+    <div class="gallery-item">
+      <div class="img" style="background-image:url('img/photo-1551218808-94e220e084d2.jpg'), linear-gradient(135deg,#4f3a2c,#1f1510);"></div>
+      <div class="text">
+        <div class="stars">★★ Michelin</div>
+        <h5>Steirereck</h5>
+        <div class="meta">Wien</div>
+        <p>Eines der besten Restaurants der Welt. Mit moderner österreichischer Küche.</p>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <div class="img" style="background-image:url('img/photo-1546069901-ba9599a7e63c.jpg'), linear-gradient(135deg,#3a4f4f,#152c2c);"></div>
+      <div class="text">
+        <div class="stars">★ Michelin</div>
+        <h5>Mraz & Sohn</h5>
+        <div class="meta">Wien</div>
+        <p>Familien-Restaurant mit großer Tradition und kreativen Gerichten.</p>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <div class="img" style="background-image:url('img/photo-1565299624946-b28f40a0ae38.jpg'), linear-gradient(135deg,#5c4d3a,#2c1f15);"></div>
+      <div class="text">
+        <div class="stars">★★ Michelin</div>
+        <h5>Ikarus</h5>
+        <div class="meta">Salzburg · Hangar-7</div>
+        <p>Einzigartiges Konzept: jeden Monat kocht ein anderer Sterne-Koch aus der Welt.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="price-card">
+    <h3>Preis & Details</h3>
+    <div class="flight-box">
+      <span class="class-tag">✈ Erste Klasse · First Class</span>
+      <h4>Ihre Flüge</h4>
+      <div class="flight-row">
+        <div class="city">Madrid <small>MAD</small></div>
+        <div class="arrow">→</div>
+        <div class="city">Wien <small>VIE</small></div>
+        <div class="price">3.500 €</div>
+      </div>
+      <div class="flight-row">
+        <div class="city">Innsbruck <small>INN</small></div>
+        <div class="arrow">→</div>
+        <div class="city">Madrid <small>MAD</small></div>
+        <div class="price">3.300 €</div>
+      </div>
+    </div>
+    <div class="breakdown">
+      <div class="row"><span>Hotel Sacher Wien — 3 Nächte (Suite)</span><span>4.500 €</span></div>
+      <div class="row"><span>Hotel Goldener Hirsch Salzburg — 3 Nächte</span><span>3.200 €</span></div>
+      <div class="row"><span>Aqua Dome Innsbruck — 3 Nächte</span><span>3.500 €</span></div>
+      <div class="row"><span>Privatjet Wien → Salzburg</span><span>4.500 €</span></div>
+      <div class="row"><span>Sterne-Restaurants (Steirereck, Mraz, Ikarus...)</span><span>4.500 €</span></div>
+      <div class="row"><span>VIP Skipass + Privater Ski-Lehrer</span><span>2.500 €</span></div>
+      <div class="row"><span>Privatführungen + Schloss Schönbrunn</span><span>2.000 €</span></div>
+      <div class="row"><span>Privater Transfer + Luxus-Auto</span><span>1.200 €</span></div>
+      <div class="row"><span>Spa + Therme + Aktivitäten</span><span>1.800 €</span></div>
+      <div class="row"><span>Flüge Erste Klasse (pro Person)</span><span>6.800 €</span></div>
+    </div>
+    <div class="total">
+      <span class="label">Gesamtpreis</span>
+      <span class="amount">31.500 €<small>pro Person · alles inklusive</small></span>
+    </div>
+  </div>
+</section>
+
+<!-- ============== DEUTSCHLAND ============== -->
+<section class="trip-section" id="deutschland">
+  <div class="trip-hero" style="background-image:url('img/photo-1583407723467-9b2d22504831.jpg'), linear-gradient(135deg,#4d5c3a,#1f2c15);">
+    <div class="trip-hero-content">
+      <div class="country">🇩🇪 DEUTSCHLAND · FAMILIE</div>
+      <h2>Magisches Deutschland<span>Eine Reise für die ganze Familie</span></h2>
+      <div class="info-row">
+        <span>📅 <strong>11. – 21. Dezember 2026</strong></span>
+        <span>👥 <strong>Für Familien</strong></span>
+        <span>✈️ <strong>Erste Klasse</strong></span>
+        <span>🏰 <strong>München → Berlin</strong></span>
+      </div>
+    </div>
+  </div>
+
+  <p class="trip-intro">
+    Diese Reise ist perfekt für die ganze Familie. Sie besuchen München, Nürnberg und Berlin.
+    Sie sehen das berühmte Schloss Neuschwanstein. Sie besuchen die magischen Weihnachtsmärkte.
+    Es gibt viele Aktivitäten für Kinder. Eine wahre Märchenreise.
+  </p>
+
+  <div class="itinerary">
+    <div class="day">
+      <div class="day-num"><small>Tag</small><strong>1</strong></div>
+      <div class="day-content">
+        <h4>Ankunft in München</h4>
+        <div class="city">München</div>
+        <ul>
+          <li>Transfer mit Luxus-Auto vom Flughafen.</li>
+          <li>Check-in im "Mandarin Oriental Munich".</li>
+          <li>Familien-Abendessen im Hotel.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="day">
+      <div class="day-num"><small>Tag</small><strong>2</strong></div>
+      <div class="day-content">
+        <h4>München entdecken</h4>
+        <div class="city">München</div>
+        <ul>
+          <li>Privater Besuch im BMW Museum (toll für Kinder!).</li>
+          <li>VIP-Tour durch den Weihnachtsmarkt.</li>
+          <li>Abendessen im "Tantris" (2★ Michelin).</li>
+        </ul>
+      </div>
+    </div>
+    <div class="day">
+      <div class="day-num"><small>Tag</small><strong>3</strong></div>
+      <div class="day-content">
+        <h4>Schloss Neuschwanstein</h4>
+        <div class="city">München → Schloss Neuschwanstein</div>
+        <ul>
+          <li>Privater Besuch im Schloss Neuschwanstein. Wie ein Disney-Märchen!</li>
+          <li>Gourmet-Picknick in den Bergen.</li>
+          <li>Rückkehr nach München.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="day">
+      <div class="day-num"><small>Tag</small><strong>4</strong></div>
+      <div class="day-content">
+        <h4>Auf nach Nürnberg</h4>
+        <div class="city">München → Nürnberg</div>
+        <ul>
+          <li>Transfer in die historische Stadt.</li>
+          <li>Check-in im "Le Méridien Grand Hotel Nürnberg".</li>
+          <li>Abendessen im Hotel.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="day">
+      <div class="day-num"><small>Tag</small><strong>5</strong></div>
+      <div class="day-content">
+        <h4>Magie in Nürnberg</h4>
+        <div class="city">Nürnberg</div>
+        <ul>
+          <li>Besuch des berühmten Christkindlmarkts.</li>
+          <li>Spezielle Aktivitäten für Kinder.</li>
+          <li>Traditionelles Abendessen.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="day">
+      <div class="day-num"><small>Tag</small><strong>6</strong></div>
+      <div class="day-content">
+        <h4>Mit dem Zug nach Berlin</h4>
+        <div class="city">Nürnberg → Berlin</div>
+        <ul>
+          <li>Erste Klasse Zug nach Berlin.</li>
+          <li>Check-in im legendären "Hotel Adlon Kempinski".</li>
+        </ul>
+      </div>
+    </div>
+    <div class="day">
+      <div class="day-num"><small>Tag</small><strong>7</strong></div>
+      <div class="day-content">
+        <h4>Berlin entdecken</h4>
+        <div class="city">Berlin</div>
+        <ul>
+          <li>Privater Tour durch die Stadt.</li>
+          <li>Besuch am berühmten Brandenburger Tor.</li>
+          <li>Abendessen im "Tim Raue" (2★ Michelin).</li>
+        </ul>
+      </div>
+    </div>
+    <div class="day">
+      <div class="day-num"><small>Tag</small><strong>8</strong></div>
+      <div class="day-content">
+        <h4>Familien-Tag in Berlin</h4>
+        <div class="city">Berlin</div>
+        <ul>
+          <li>Interaktives Museum für Kinder.</li>
+          <li>Familien-Aktivitäten den ganzen Tag.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="day">
+      <div class="day-num"><small>Tag</small><strong>9</strong></div>
+      <div class="day-content">
+        <h4>Freier Tag</h4>
+        <div class="city">Berlin</div>
+        <ul>
+          <li>Tag frei für Luxus-Shopping.</li>
+          <li>Letztes Familien-Abendessen.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="day">
+      <div class="day-num"><small>Tag</small><strong>10</strong></div>
+      <div class="day-content">
+        <h4>Rückreise</h4>
+        <div class="city">Berlin → Madrid</div>
+        <ul>
+          <li>Transfer mit Premium-Auto zum Flughafen.</li>
+          <li>Erste Klasse Flug nach Hause.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="gallery-title">
+    <h3>Unsere <span>Hotels</span> in Deutschland</h3>
+  </div>
+  <div class="gallery">
+    <div class="gallery-item">
+      <div class="img" style="background-image:url('img/photo-1582719508461-905c673771fd.jpg'), linear-gradient(135deg,#3a4f6c,#15243a);"></div>
+      <div class="text">
+        <div class="stars">★★★★★</div>
+        <h5>Mandarin Oriental Munich</h5>
+        <div class="meta">München · 3 Nächte</div>
+        <p>Ein Luxus-Hotel im Herzen von München. Mit großen Familien-Suites.</p>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <div class="img" style="background-image:url('img/photo-1611892440504-42a792e24d32.jpg'), linear-gradient(135deg,#4f3a5c,#1f152c);"></div>
+      <div class="text">
+        <div class="stars">★★★★★</div>
+        <h5>Le Méridien Grand Hotel</h5>
+        <div class="meta">Nürnberg · 2 Nächte</div>
+        <p>Ein klassisches Grand-Hotel mit modernem Service. Direkt im Stadtzentrum.</p>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <div class="img" style="background-image:url('img/photo-1568084680786-a84f91d1153c.jpg'), linear-gradient(135deg,#5c3a3a,#2c1515);"></div>
+      <div class="text">
+        <div class="stars">★★★★★</div>
+        <h5>Hotel Adlon Kempinski</h5>
+        <div class="meta">Berlin · 4 Nächte</div>
+        <p>Das legendärste Hotel in Berlin, direkt am Brandenburger Tor. Perfekt für Familien.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="gallery-title">
+    <h3>Unsere <span>Restaurants</span></h3>
+  </div>
+  <div class="gallery">
+    <div class="gallery-item">
+      <div class="img" style="background-image:url('img/photo-1544025162-d76694265947.jpg'), linear-gradient(135deg,#4f3a2c,#1f1510);"></div>
+      <div class="text">
+        <div class="stars">★★ Michelin</div>
+        <h5>Tantris</h5>
+        <div class="meta">München</div>
+        <p>Das ikonischste Sterne-Restaurant in München. Familien-freundlich mit speziellem Menü.</p>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <div class="img" style="background-image:url('img/photo-1537047902294-62a40c20a6ae.jpg'), linear-gradient(135deg,#3a4f4f,#152c2c);"></div>
+      <div class="text">
+        <div class="stars">★★ Michelin</div>
+        <h5>Tim Raue</h5>
+        <div class="meta">Berlin</div>
+        <p>Asiatische Fusion-Küche von einem berühmten Koch. Modern und kreativ.</p>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <div class="img" style="background-image:url('img/photo-1555396273-367ea4eb4db5.jpg'), linear-gradient(135deg,#5c4d3a,#2c1f15);"></div>
+      <div class="text">
+        <div class="stars">★★★★★</div>
+        <h5>Schloss Restaurant</h5>
+        <div class="meta">Schloss Neuschwanstein</div>
+        <p>Privates Picknick in den bayerischen Bergen. Mit Blick auf das Schloss.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="price-card">
+    <h3>Preis & Details</h3>
+    <div class="flight-box">
+      <span class="class-tag">✈ Erste Klasse · First Class</span>
+      <h4>Ihre Flüge (Familie zu 4)</h4>
+      <div class="flight-row">
+        <div class="city">Madrid <small>MAD</small></div>
+        <div class="arrow">→</div>
+        <div class="city">München <small>MUC</small></div>
+        <div class="price">7.000 €</div>
+      </div>
+      <div class="flight-row">
+        <div class="city">Berlin <small>BER</small></div>
+        <div class="arrow">→</div>
+        <div class="city">Madrid <small>MAD</small></div>
+        <div class="price">7.000 €</div>
+      </div>
+    </div>
+    <div class="breakdown">
+      <div class="row"><span>Mandarin Oriental München — 3 Nächte (Familien-Suite)</span><span>4.800 €</span></div>
+      <div class="row"><span>Le Méridien Nürnberg — 2 Nächte</span><span>1.800 €</span></div>
+      <div class="row"><span>Hotel Adlon Berlin — 4 Nächte (Familien-Suite)</span><span>6.400 €</span></div>
+      <div class="row"><span>Privater Besuch Schloss Neuschwanstein</span><span>2.500 €</span></div>
+      <div class="row"><span>Sterne-Restaurants (Tantris, Tim Raue...)</span><span>5.000 €</span></div>
+      <div class="row"><span>VIP-Aktivitäten für Kinder</span><span>3.000 €</span></div>
+      <div class="row"><span>Privater Chauffeur + Premium-Auto</span><span>4.500 €</span></div>
+      <div class="row"><span>Erste Klasse Zug Nürnberg → Berlin (Familie)</span><span>1.200 €</span></div>
+      <div class="row"><span>Privatführungen + Weihnachtsmärkte VIP</span><span>2.800 €</span></div>
+      <div class="row"><span>Flüge Erste Klasse (Familie zu 4)</span><span>14.000 €</span></div>
+    </div>
+    <div class="total">
+      <span class="label">Gesamtpreis</span>
+      <span class="amount">45.000 €<small>pro Familie (4) · alles inklusive</small></span>
+    </div>
+  </div>
+</section>
+
+<!-- ============== AGENTS ============== -->
+<section class="agents" id="agenten">
+  <div class="section-title">
+    <div class="ornament">✦ UNSER TEAM ✦</div>
+    <h2>Unsere <span>Reise-Agenten</span></h2>
+    <p>Wir sind ein kleines Team von drei Agenten. Wir sind passionierte Reisende und wir helfen Ihnen, die perfekte Reise zu planen.</p>
+  </div>
+  <div class="agents-grid">
+    <div class="agent">
+      <div class="photo" style="background-image:linear-gradient(135deg, #c9a96e, #8c7a4f), url('img/photo-1534528741775-53994a69daeb.jpg'); background-blend-mode: multiply;"></div>
+      <h4>Carla</h4>
+      <div class="role">Gründerin · Schweiz Spezialistin</div>
+      <p>Hallo! Ich bin Carla und ich liebe die Berge. Ich bin Spezialistin für die Schweiz und romantische Reisen für Paare.</p>
+      <a class="email" href="mailto:carla@goldene-reisekunst.de">carla@goldene-reisekunst.de</a>
+      <div class="lang">🇩🇪 Deutsch · 🇪🇸 Español · 🇬🇧 English</div>
+    </div>
+    <div class="agent">
+      <div class="photo" style="background-image:linear-gradient(135deg, #c9a96e, #8c7a4f), url('img/photo-1531746020798-e6953c6e8e04.jpg'); background-blend-mode: multiply;"></div>
+      <h4>Sara</h4>
+      <div class="role">Agentin · Österreich Spezialistin</div>
+      <p>Hallo! Ich bin Sara und ich liebe die österreichische Kultur. Ich plane Reisen für Freunde und Gruppen mit viel Stil.</p>
+      <a class="email" href="mailto:sara@goldene-reisekunst.de">sara@goldene-reisekunst.de</a>
+      <div class="lang">🇩🇪 Deutsch · 🇦🇹 Wiener Dialekt · 🇪🇸 Español</div>
+    </div>
+    <div class="agent">
+      <div class="photo" style="background-image:linear-gradient(135deg, #c9a96e, #8c7a4f), url('img/photo-1500648767791-00dcc994a43e.jpg'); background-blend-mode: multiply;"></div>
+      <h4>José</h4>
+      <div class="role">Agent · Deutschland Spezialist</div>
+      <p>Hallo! Ich bin José und ich liebe Familien-Reisen. Ich kenne Deutschland sehr gut und ich plane magische Reisen für Familien.</p>
+      <a class="email" href="mailto:jose@goldene-reisekunst.de">jose@goldene-reisekunst.de</a>
+      <div class="lang">🇩🇪 Deutsch · 🇪🇸 Español · 🇬🇧 English</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== CONTACT ============== -->
+<section class="contact" id="kontakt">
+  <div class="section-title">
+    <div class="ornament">✦ KONTAKT ✦</div>
+    <h2>Buchen Sie <span>Ihre Reise</span></h2>
+    <p>Schreiben Sie uns. Wir antworten in 24 Stunden. Wir helfen Ihnen gern.</p>
+  </div>
+  <div class="contact-info">
+    <div class="item">
+      <h4>📧 E-Mail</h4>
+      <p>info@goldene-reisekunst.de</p>
+    </div>
+    <div class="item">
+      <h4>📞 Telefon</h4>
+      <p>+49 (0) 30 123 456 78</p>
+    </div>
+    <div class="item">
+      <h4>📍 Büro</h4>
+      <p>Maximilianstraße 12<br>80539 München, Deutschland</p>
+    </div>
+    <div class="item">
+      <h4>🕐 Öffnungszeiten</h4>
+      <p>Mo. – Fr. · 9:00 – 19:00<br>Sa. · 10:00 – 14:00</p>
+    </div>
+  </div>
+  <div style="margin-top: 50px;">
+    <a href="mailto:info@goldene-reisekunst.de" class="btn-gold">Jetzt anfragen</a>
+  </div>
+</section>
+
+<!-- ============== FOOTER ============== -->
+<footer>
+  <div class="logo">Goldene Reisekunst<small>Luxusreisen seit 2026</small></div>
+  <p>Goldene Reise-Kunst · Reisen mit Stil und Klasse</p>
+  <div class="socials">
+    <a href="#">f</a>
+    <a href="#">in</a>
+    <a href="#">ig</a>
+    <a href="#">@</a>
+  </div>
+  <div class="copy">
+    © 2026 Goldene Reisekunst · Alle Rechte vorbehalten · Made with ✦ in München
+  </div>
+</footer>
+
+</body>
+</html>
